@@ -1,3 +1,3 @@
 # Overview
 * [Home](./Home)
-* [Page 1](./Project_Plan)
+* [Project plan](./Project_Plan)
