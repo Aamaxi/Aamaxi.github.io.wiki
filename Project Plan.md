@@ -18,6 +18,16 @@ I will use sections for
   "age": 25
 }
 ```
+
+
+```mermaid
+  graph TD;
+      A-->B;
+      A-->C;
+      B-->D;
+      C-->D;
+```
+
 # CSS-styles
 # JS för interaktivitet och funktionalitet (ev. backend som krävs)
 # Testning
