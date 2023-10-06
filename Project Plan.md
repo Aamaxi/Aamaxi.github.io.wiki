@@ -21,11 +21,15 @@ I will use sections for
 
 
 ```mermaid
-  graph TD;
-      A-->B;
-      A-->C;
-      B-->D;
-      C-->D;
+  ```mermaid
+gantt
+    dateFormat YYYY-MM-DD
+    title Project Schedule
+
+    section Tasks
+    Task 1:     2023-10-01, 5d
+    Task 2:     2023-10-06, 5d
+    Task 3:     2023-10-11, 5d
 ```
 
 # CSS-styles
