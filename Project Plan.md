@@ -21,7 +21,6 @@ I will use sections for
 
 
 ```mermaid
-  ```mermaid
 gantt
     dateFormat YYYY-MM-DD
     title Project Schedule
