@@ -22,12 +22,17 @@ I will use sections for
 
 ```mermaid
 gantt
+    Initial milestone: milestone, m1, 29..08
     dateFormat YYYY-MM-DD
     title Project Schedule
 
     section HTML
     Create basic HTML structure for all pages:     2023-10-01, 5d
     Define specific areas of webpage (header, footer, main, etc):     2023-10-06, 5d
+
+    section CSS
+    Final milestone: milestone, m2, 19..12
+
 ```
 
 # CSS-styles
