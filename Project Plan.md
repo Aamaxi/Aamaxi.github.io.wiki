@@ -30,12 +30,20 @@ gantt
     Structure for HTML code: done, 2023-08-29, 2d
     Create HTML code for all pages: done, 2023-08-31, 2d
 
-    section CSS structure-homepage
+    section CSS structure - homepage
     Add basic CSS / Flexbox: done, 2023-09-02, 30d
     Perfect structure and positioning of HTML elements: active, 2023-10-2, 28d
     Make homepage responsive to different screen sizes / devices: 2023-10-30, 10d
     
-    section CSS structure-
+    
+    section CSS structure - the_future-page and the_now-page
+    Implement and add to CSS file to work with the_future-page and the_now-page: 2023-11-10, 15d
+    
+    section CSS style
+    Design own button: 2023-11-25, 7d
+    Add background-images to pages: 2023-12-02, 10d
+    Add color and typography: 2023-12-10, 9d
+
     First draft: milestone, 2023-12-19, 1d 
 ```
 
