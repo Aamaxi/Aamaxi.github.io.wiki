@@ -39,7 +39,7 @@ gantt
 ...
 
 ### Features that will be added
-- begin development of My_History-page
+- Add My_History-page
 - Javascript functionality
   - Form validation for Contact_me-section
   - Dropdown menu for mobile devices
