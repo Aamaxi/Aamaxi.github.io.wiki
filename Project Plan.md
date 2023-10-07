@@ -2,9 +2,6 @@
 
 ## First draft - december 12
 
-### Features that will be added
-...
-
 ### Timeline
 ```mermaid
 gantt
@@ -32,6 +29,9 @@ gantt
 
     First draft: milestone, 2023-12-19, 1d
 ```
+
+### Features that will be added
+...
 
 ## Final draft - march 26
 
