@@ -39,7 +39,7 @@ gantt
     section CSS structure - the_future-page and the_now-page
     Implement and add to CSS file to work with the_future-page and the_now-page: 2023-11-10, 15d
     
-    section CSS style
+    section CSS style - all pages
     Design own button: 2023-11-25, 7d
     Add background-images to pages: 2023-12-02, 10d
     Add color and typography: 2023-12-10, 9d
