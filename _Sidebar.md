@@ -1,6 +1,8 @@
 # Overview
 * [Home](./Home)
 * [Project plan](./Project_Plan)
+  * [First draft](./Project_Plan#first-draft---december-12)
+  * [Final draft](./Project_Plan#final-draft---march-26)
 
 # Logbook
 * [07 10](./07_10)

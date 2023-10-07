@@ -31,7 +31,19 @@ gantt
 ```
 
 ### Features that will be added
-...
+- Html:
+  - Create basic HTML structure for all pages
+  - Define specific areas - header, footer, main, etc
+- CSS:
+  - Responsiveness:
+    - Work on structuring elements to match Figma page
+    - Make website responsive to different screen sizes / devices
+  - Styling:
+    - Typography
+    - Color
+    - Stylized buttons 
+
+
 
 ## Final draft - march 26
 
@@ -40,12 +52,12 @@ gantt
 
 ### Features that will be added
 - Add and finish My_History-page
-- Javascript functionality
+- Javascript:
   - Form validation for Contact_me-section
   - Dropdown menu for mobile devices
   - Dark theme for pages
   - Add multiple languages support use geolocation to add default language depending on location
-- Backend functionality
+- Backend:
   - Save Contact_me-forms on server
   - Cookies for saving dark or light theme / language?
 
