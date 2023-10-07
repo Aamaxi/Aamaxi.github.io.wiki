@@ -1,25 +1,11 @@
-# Wireframe & mockups (Figma)
-## Reason
-I will be working on changing some aspects of my Figma project that are a bit lacking.
-## Changes
-- Add to my projects section on homepage because it is very bland
-- My History page
-  - Year points because they don't look good in Figma right now
-# Tidsplan (milstolpar, uppgifter etc)
-1. Här tänker jag att vi har en första draft till jullovet (ingen testning/optimering ännu) 
-2. En ”färdig” version till påsklovet (du kommer alltså få  formell” feedback i två omgångar) 
-3. Använd gärna något visuellt verktyg för detta, kanske gantt?
-# HTML-structure
-I will use sections for 
-```
-{
-  "firstName": "John",
-  "lastName": "Smith",
-  "age": 25
-}
-```
+# Plans for the project
 
+## First draft - december 12
 
+### Features that will be added
+...
+
+### Timeline
 ```mermaid
 gantt
     dateFormat YYYY-MM-DD
@@ -47,9 +33,28 @@ gantt
     First draft: milestone, 2023-12-19, 1d
 ```
 
-# CSS-styles
-# JS för interaktivitet och funktionalitet (ev. backend som krävs)
-# Testning
-# Deployment och lansering
-# Uppföljning (t.ex. planera för framtida funktioner, är det relevant?)
-# Efterarbete: Utvärdering, dokumentation, reflektion...
+## Final draft - march 26
+
+### Timeline
+...
+
+### Features that will be added
+- begin development of My_History-page
+- Javascript functionality
+  - Form validation for Contact_me-section
+  - Dropdown menu for mobile devices
+  - Dark theme for pages
+  - Add multiple languages support use geolocation to add default language depending on location
+- Backend functionality
+  - Save Contact_me-forms on server
+  - Cookies for saving dark or light theme / language?
+
+
+### Testing for final draft
+- Functional Testing: Ensure that all features and functions work as intended.
+- Usability Testing: Evaluate the website's user-friendliness and navigation.
+- Performance Testing: Measure load times, response times, and scalability.
+- Security Testing: Identify vulnerabilities and assess data protection.
+- Compatibility Testing: Test the website across different browsers, devices, and - screen sizes.
+- Accessibility Testing: Ensure the website is accessible to individuals with disabilities (compliance with WCAG standards).
+- Regression Testing: Verify that new updates or changes do not break existing functionality.
