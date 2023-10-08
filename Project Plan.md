@@ -7,7 +7,7 @@
 gantt
     dateFormat YYYY-MM-DD
     Start of webpage: milestone, 2023-08-29, 1d
-    TickInterval 1week
+    TickInterval 1day
     title Project Schedule
 
     section HTML
