@@ -4,7 +4,7 @@
 I am Aron Corestav, a...
 
 ## About the website
-This website will generally serve as a portfolio, showing my educational and professional background and projects I am working on / have worked on. It may include some blogs about my future plans or other topics that spark my interest.
+This website will generally serve as a portfolio, showing my educational and professional background and projects I am working on/have worked on. It may include some blogs about my future plans or other topics that spark my interest.
 
 ## Navigating the portfolio
 
