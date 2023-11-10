@@ -30,18 +30,6 @@ gantt
     First draft: milestone, 2023-12-19, 1d
 ```
 
-### Background
-Why was the project initiated: 
-The reasoning for this project is for me to be able to have an easily accessable portfolio for 
-### Målgrupp
-### Målsättning
-### Problemformulering
-### Omfattning & begränsningar
-### Prioriteringsordning
-### Kommunicera syfte
-### Mätbara framgångsfaktorer
-### Tidsplan
-
 ### Features that will be added
 - Html:
   - Create basic HTML structure for all pages
