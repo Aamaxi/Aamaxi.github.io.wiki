@@ -1,6 +1,6 @@
 # Plans for the project
 
-## First draft - december 12
+## First draft - December 12
 
 ### Timeline
 ```mermaid
@@ -31,7 +31,7 @@ gantt
 ```
 
 ### Features that will be added
-- Html:
+- HTML:
   - Create basic HTML structure for all pages
   - Define specific areas - header, footer, main, etc
 - CSS:
@@ -45,14 +45,14 @@ gantt
 
 
 
-## Final draft - march 26
+## Final draft - March 26
 
 ### Timeline
 ...
 
 ### Features that will be added
 - Add and finish My_History-page
-- Javascript:
+- JS:
   - Form validation for Contact_me-section
   - Dropdown menu for mobile devices
   - Dark theme for pages
