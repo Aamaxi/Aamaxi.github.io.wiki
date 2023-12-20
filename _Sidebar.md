@@ -5,6 +5,7 @@
   * [Final draft](./Project_Plan#final-draft---march-26)
 
 # Logbook
+* [20 12](./20_12)
 * [08 12](./08_12)
 * [06 12](./06_12)
 * [05 12](./05_12)
